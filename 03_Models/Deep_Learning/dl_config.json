@@ -1,0 +1,13 @@
+{
+    "vocab_size": 30000,
+    "max_seq_len": 80,
+    "embed_dim": 128,
+    "batch_size": 128,
+    "best_dl_model": "BiGRU",
+    "best_validation_macro_f1": 0.5327836138942201,
+    "class_weights": {
+        "0": 4.766775905118601,
+        "1": 7.8502955538422,
+        "2": 0.37554018749039497
+    }
+}

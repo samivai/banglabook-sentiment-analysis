@@ -1,0 +1,29 @@
+# Netlify local link state (never commit)
+.netlify
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+
+# Large datasets and heavy model weights (stored on Google Drive)
+01_Dataset/raw/
+01_Dataset/cleaned/
+01_Dataset/processed/
+01_Dataset/features/*.npz
+01_Dataset/features/*.npy
+03_Models/BanglaBERT/*.safetensors
+03_Models/BanglaBERT/*.bin
+03_Models/Deep_Learning/*.pt
+03_Models/Tuned/*.pt
+04_Results/**/*.npy
+04_Results/**/*.csv
+!04_Results/Final_Test_Evaluation/*.csv
+!04_Results/Hyperparameter_Tuning/*.csv
+!04_Results/Ensemble/*.csv
+!04_Results/Deep_Learning/*.csv
+05_Explainability/*errors.csv
+CSE432_Bangla_Sentiment_Analysis_Package.zip
+
+# Separate assignment files
+TensorFlow_vs_PyTorch_Assignment.*

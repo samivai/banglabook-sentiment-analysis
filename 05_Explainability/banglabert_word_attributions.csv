@@ -1,0 +1,171 @@
+﻿Case,Type,True,Predicted,Confidence,Position,Word,Importance
+1,Correct Positive,positive,positive,0.8762,0,অসাধারণ,-0.00097
+1,Correct Positive,positive,positive,0.8762,1,একটা,0.0071
+1,Correct Positive,positive,positive,0.8762,2,বই।,0.00156
+1,Correct Positive,positive,positive,0.8762,3,সত্যি,-0.00039
+1,Correct Positive,positive,positive,0.8762,4,আমি,-0.00014
+1,Correct Positive,positive,positive,0.8762,5,মুগ্ধ।,-0.00094
+1,Correct Positive,positive,positive,0.8762,6,বইটা,-0.00036
+1,Correct Positive,positive,positive,0.8762,7,পড়ে,5e-05
+1,Correct Positive,positive,positive,0.8762,8,অনেক,0.00229
+1,Correct Positive,positive,positive,0.8762,9,বন্ধুকে,0.0007
+1,Correct Positive,positive,positive,0.8762,10,এই,0.00037
+1,Correct Positive,positive,positive,0.8762,11,বইটা,0.00027
+1,Correct Positive,positive,positive,0.8762,12,উপহার,0.00052
+1,Correct Positive,positive,positive,0.8762,13,দিয়েছি।,0.00026
+1,Correct Positive,positive,positive,0.8762,14,❤️,0.00079
+2,Correct Positive,positive,positive,0.876,0,ইসলামি,-0.00056
+2,Correct Positive,positive,positive,0.876,1,আকীদার,0.00121
+2,Correct Positive,positive,positive,0.876,2,উপর,0.00069
+2,Correct Positive,positive,positive,0.876,3,লেখা,-0.00064
+2,Correct Positive,positive,positive,0.876,4,একটি,-7e-05
+2,Correct Positive,positive,positive,0.876,5,বই।,0.00055
+2,Correct Positive,positive,positive,0.876,6,আলহামদুলিল্লাহ,0.00562
+2,Correct Positive,positive,positive,0.876,7,আমি,0.00076
+2,Correct Positive,positive,positive,0.876,8,এই,0.00025
+2,Correct Positive,positive,positive,0.876,9,বই,0.0001
+2,Correct Positive,positive,positive,0.876,10,পরছি,0.00121
+2,Correct Positive,positive,positive,0.876,11,এবং,-1e-05
+2,Correct Positive,positive,positive,0.876,12,খুব,-8e-05
+2,Correct Positive,positive,positive,0.876,13,সহজ,0.00081
+2,Correct Positive,positive,positive,0.876,14,ভাবে,-0.0001
+2,Correct Positive,positive,positive,0.876,15,লিখা,0.00073
+2,Correct Positive,positive,positive,0.876,16,আছে।,-0.00018
+3,Correct Positive,positive,positive,0.8758,0,আমার,0.00031
+3,Correct Positive,positive,positive,0.8758,1,দেখা,-1e-05
+3,Correct Positive,positive,positive,0.8758,2,সেরা,0.00142
+3,Correct Positive,positive,positive,0.8758,3,বই।গণিত,0.00129
+3,Correct Positive,positive,positive,0.8758,4,ভীতি,0.00064
+3,Correct Positive,positive,positive,0.8758,5,দূর,0.00108
+3,Correct Positive,positive,positive,0.8758,6,হবে,0.00132
+3,Correct Positive,positive,positive,0.8758,7,এই,0.00064
+3,Correct Positive,positive,positive,0.8758,8,বইটি,0.00185
+3,Correct Positive,positive,positive,0.8758,9,পড়লে______,0.00271
+3,Correct Positive,positive,positive,0.8758,10,কথা,0.0016
+3,Correct Positive,positive,positive,0.8758,11,দিলাম।,0.00422
+4,Correct Negative,negative,negative,0.9892,0,খুব,6e-05
+4,Correct Negative,negative,negative,0.9892,1,বাজে,0.00075
+4,Correct Negative,negative,negative,0.9892,2,অনুবাদ।,0.00028
+4,Correct Negative,negative,negative,0.9892,3,মনে,0.00025
+4,Correct Negative,negative,negative,0.9892,4,হচ্ছে,0.00018
+4,Correct Negative,negative,negative,0.9892,5,গুগল,0.0004
+4,Correct Negative,negative,negative,0.9892,6,ট্রান্সলেট,9e-05
+4,Correct Negative,negative,negative,0.9892,7,ইউজ,-3e-05
+4,Correct Negative,negative,negative,0.9892,8,করে,0.00011
+4,Correct Negative,negative,negative,0.9892,9,অনুবাদ,-4e-05
+4,Correct Negative,negative,negative,0.9892,10,করেছে।,0.00053
+4,Correct Negative,negative,negative,0.9892,11,রকমারির,-8e-05
+4,Correct Negative,negative,negative,0.9892,12,উচিত,0.00021
+4,Correct Negative,negative,negative,0.9892,13,এসব,6e-05
+4,Correct Negative,negative,negative,0.9892,14,অনুবাদকের,0.00011
+4,Correct Negative,negative,negative,0.9892,15,বই,0.00023
+4,Correct Negative,negative,negative,0.9892,16,তাদের,6e-05
+4,Correct Negative,negative,negative,0.9892,17,ওয়েবসাইটে,-3e-05
+4,Correct Negative,negative,negative,0.9892,18,না,5e-05
+4,Correct Negative,negative,negative,0.9892,19,রাখা।,0.00011
+5,Correct Negative,negative,negative,0.9892,0,জঘন্য,0.00035
+5,Correct Negative,negative,negative,0.9892,1,"অনুবাদ,",0.00018
+5,Correct Negative,negative,negative,0.9892,2,পড়ার,4e-05
+5,Correct Negative,negative,negative,0.9892,3,মতো,0.00019
+5,Correct Negative,negative,negative,0.9892,4,না।,0.00028
+5,Correct Negative,negative,negative,0.9892,5,কারো,-0.00011
+5,Correct Negative,negative,negative,0.9892,6,পড়তে,0.00095
+5,Correct Negative,negative,negative,0.9892,7,ইচ্ছা,0.00226
+5,Correct Negative,negative,negative,0.9892,8,করলে,0.00067
+5,Correct Negative,negative,negative,0.9892,9,অনলাইন,0.00113
+5,Correct Negative,negative,negative,0.9892,10,থেকে,0.00017
+5,Correct Negative,negative,negative,0.9892,11,পিডিএফ,-1e-05
+5,Correct Negative,negative,negative,0.9892,12,নামিয়ে,0.0001
+5,Correct Negative,negative,negative,0.9892,13,পড়ুন।,4e-05
+5,Correct Negative,negative,negative,0.9892,14,পুরো,0.0
+5,Correct Negative,negative,negative,0.9892,15,টাকা,0.00076
+5,Correct Negative,negative,negative,0.9892,16,টাই,0.00018
+5,Correct Negative,negative,negative,0.9892,17,জলে,-1e-05
+5,Correct Negative,negative,negative,0.9892,18,গেলো,-4e-05
+6,Correct Negative,negative,negative,0.9892,0,ফালতু,0.00116
+6,Correct Negative,negative,negative,0.9892,1,বই।,0.0009
+6,Correct Negative,negative,negative,0.9892,2,কেউ,4e-05
+6,Correct Negative,negative,negative,0.9892,3,নিবেন,8e-05
+6,Correct Negative,negative,negative,0.9892,4,না।,0.0005
+6,Correct Negative,negative,negative,0.9892,5,নতুন,0.00036
+6,Correct Negative,negative,negative,0.9892,6,মলাটে,4e-05
+6,Correct Negative,negative,negative,0.9892,7,পুরোনো,0.00014
+6,Correct Negative,negative,negative,0.9892,8,বই,0.00032
+6,Correct Negative,negative,negative,0.9892,9,ধরিয়ে,6e-05
+6,Correct Negative,negative,negative,0.9892,10,দিয়েছে।,0.00034
+6,Correct Negative,negative,negative,0.9892,11,বইতে,0.00012
+6,Correct Negative,negative,negative,0.9892,12,সাম্প্রতিক,0.00019
+6,Correct Negative,negative,negative,0.9892,13,প্রশ্নাবলী,0.0003
+6,Correct Negative,negative,negative,0.9892,14,দেওয়া,0.00023
+6,Correct Negative,negative,negative,0.9892,15,সব,0.00037
+6,Correct Negative,negative,negative,0.9892,16,২০১৮,0.00016
+6,Correct Negative,negative,negative,0.9892,17,সালের।,0.00032
+7,Correct Neutral,neutral,neutral,0.9189,0,ভাল,0.00099
+7,Correct Neutral,neutral,neutral,0.9189,1,তবে,0.02248
+7,Correct Neutral,neutral,neutral,0.9189,2,মসৃণ,0.00271
+7,Correct Neutral,neutral,neutral,0.9189,3,বিতরণে,0.00226
+7,Correct Neutral,neutral,neutral,0.9189,4,উন্নতি,0.0011
+7,Correct Neutral,neutral,neutral,0.9189,5,প্রয়োজন।সিএস,0.00046
+7,Correct Neutral,neutral,neutral,0.9189,6,গ্রাহক,0.00138
+7,Correct Neutral,neutral,neutral,0.9189,7,সন্তুষ্টি,0.00306
+7,Correct Neutral,neutral,neutral,0.9189,8,সম্পর্কে,0.00174
+7,Correct Neutral,neutral,neutral,0.9189,9,আরও,0.00482
+7,Correct Neutral,neutral,neutral,0.9189,10,সচেতন,0.00142
+7,Correct Neutral,neutral,neutral,0.9189,11,হওয়া,0.00218
+7,Correct Neutral,neutral,neutral,0.9189,12,উচিত।,0.0018
+8,Correct Neutral,neutral,neutral,0.9158,0,ভিক্টর,0.00133
+8,Correct Neutral,neutral,neutral,0.9158,1,হুগে,0.00281
+8,Correct Neutral,neutral,neutral,0.9158,2,একটু,0.05394
+8,Correct Neutral,neutral,neutral,0.9158,3,অন্য,-0.0006
+8,Correct Neutral,neutral,neutral,0.9158,4,রকম.,-0.00118
+8,Correct Neutral,neutral,neutral,0.9158,5,তবে,0.00662
+8,Correct Neutral,neutral,neutral,0.9158,6,ট্রান্সলেশন,0.02038
+8,Correct Neutral,neutral,neutral,0.9158,7,তা,-0.00083
+8,Correct Neutral,neutral,neutral,0.9158,8,আর,-0.00128
+8,Correct Neutral,neutral,neutral,0.9158,9,একটু,0.00085
+8,Correct Neutral,neutral,neutral,0.9158,10,সহজ,0.00706
+8,Correct Neutral,neutral,neutral,0.9158,11,হতে,0.0006
+8,Correct Neutral,neutral,neutral,0.9158,12,পারে.,0.00726
+9,Correct Neutral,neutral,neutral,0.9151,0,তবে,0.00288
+9,Correct Neutral,neutral,neutral,0.9151,1,বিষয়বস্তু,0.0017
+9,Correct Neutral,neutral,neutral,0.9151,2,আরো,0.0053
+9,Correct Neutral,neutral,neutral,0.9151,3,বিস্তারিত,-0.00067
+9,Correct Neutral,neutral,neutral,0.9151,4,তুলে,0.00644
+9,Correct Neutral,neutral,neutral,0.9151,5,ধরলে,-0.0008
+9,Correct Neutral,neutral,neutral,0.9151,6,মানসম্মত,0.00682
+9,Correct Neutral,neutral,neutral,0.9151,7,বই,-0.00143
+9,Correct Neutral,neutral,neutral,0.9151,8,হতো।,0.18051
+10,Misclassified,neutral,negative,0.9884,0,এত,0.00107
+10,Misclassified,neutral,negative,0.9884,1,জায়গা,0.00127
+10,Misclassified,neutral,negative,0.9884,2,নস্ট,0.00432
+10,Misclassified,neutral,negative,0.9884,3,করে,0.00288
+10,Misclassified,neutral,negative,0.9884,4,কেন,0.00052
+10,Misclassified,neutral,negative,0.9884,5,পেজ,0.00077
+10,Misclassified,neutral,negative,0.9884,6,বাড়ানো,0.00066
+10,Misclassified,neutral,negative,0.9884,7,হইল,0.0004
+10,Misclassified,neutral,negative,0.9884,8,বুঝলাম,0.00076
+10,Misclassified,neutral,negative,0.9884,9,"না,",0.00083
+10,Misclassified,neutral,negative,0.9884,10,কিনে,0.00165
+10,Misclassified,neutral,negative,0.9884,11,তো,0.00054
+10,Misclassified,neutral,negative,0.9884,12,"ধরা,",0.00133
+10,Misclassified,neutral,negative,0.9884,13,লেখনি,0.00034
+10,Misclassified,neutral,negative,0.9884,14,আভারেজ,0.00032
+11,Misclassified,neutral,negative,0.9879,0,সত্যিই,-0.00066
+11,Misclassified,neutral,negative,0.9879,1,ভাল্লাগে,6e-05
+11,Misclassified,neutral,negative,0.9879,2,"না,",0.69893
+11,Misclassified,neutral,negative,0.9879,3,ফালতু,0.71261
+11,Misclassified,neutral,negative,0.9879,4,সব,-0.00021
+11,Misclassified,neutral,negative,0.9879,5,কিছু,-0.00045
+12,Misclassified,positive,negative,0.9878,0,আনিসুল,0.00031
+12,Misclassified,positive,negative,0.9878,1,হক,0.00023
+12,Misclassified,positive,negative,0.9878,2,যে,-0.00017
+12,Misclassified,positive,negative,0.9878,3,কিভাবে,-0.00015
+12,Misclassified,positive,negative,0.9878,4,এত,-0.00044
+12,Misclassified,positive,negative,0.9878,5,হাস্যকর,0.90883
+12,Misclassified,positive,negative,0.9878,6,চরিত্র,-0.0001
+12,Misclassified,positive,negative,0.9878,7,কে,-7e-05
+12,Misclassified,positive,negative,0.9878,8,তৈরি,-0.00021
+12,Misclassified,positive,negative,0.9878,9,করেছে।হাসতে,-0.00032
+12,Misclassified,positive,negative,0.9878,10,হাসতে,-0.00023
+12,Misclassified,positive,negative,0.9878,11,সময়,-4e-05
+12,Misclassified,positive,negative,0.9878,12,"কাটানো,,,",0.00031

@@ -1,0 +1,20 @@
+{
+    "random_state": 42,
+    "train_samples": 61091,
+    "validation_samples": 10152,
+    "test_samples": 31209,
+    "label_mapping": {
+        "negative": 0,
+        "neutral": 1,
+        "positive": 2
+    },
+    "class_weights": {
+        "0": 4.766775905118601,
+        "1": 7.8502955538422,
+        "2": 0.37554018749039497
+    },
+    "bert_max_length": 128,
+    "primary_metric": "macro_f1",
+    "best_feature_experiment": "D - Combined TF-IDF",
+    "best_validation_macro_f1": 0.5432246419898378
+}

@@ -1,0 +1,50 @@
+Model,Params,C,Weight,Val Accuracy,Val Macro F1,Time (s)
+Linear SVM,"C=0.1, cw=balanced",0.1,balanced,0.9014972419227738,0.5839148575062141,3.62
+Linear SVM,"C=0.25, cw=balanced",0.25,balanced,0.8974586288416075,0.5728169776729698,5.02
+Linear SVM,"C=0.5, cw=balanced",0.5,balanced,0.8951930654058313,0.5663488808315922,6.82
+Linear SVM,"C=1.0, cw=balanced",1.0,balanced,0.8929275019700552,0.5626016255931269,10.02
+Linear SVM,"C=2.0, cw=balanced",2.0,balanced,0.889381402679275,0.5514540863507387,17.26
+Linear SVM,"C=0.1, cw=sqrt_balanced",0.1,sqrt_balanced,0.9092789598108747,0.5542702633632031,2.4
+Linear SVM,"C=0.25, cw=sqrt_balanced",0.25,sqrt_balanced,0.9078014184397163,0.5657726945754622,3.15
+Linear SVM,"C=0.5, cw=sqrt_balanced",0.5,sqrt_balanced,0.9052403467297084,0.5662594766116894,4.48
+Linear SVM,"C=1.0, cw=sqrt_balanced",1.0,sqrt_balanced,0.8999211977935382,0.5573120234970084,6.46
+Linear SVM,"C=2.0, cw=sqrt_balanced",2.0,sqrt_balanced,0.894602048857368,0.5507885816496426,10.04
+Linear SVM,"C=0.1, cw=mild",0.1,mild,0.9094759653270291,0.5633537382739181,2.57
+Linear SVM,"C=0.25, cw=mild",0.25,mild,0.9064223798266351,0.5665741595638116,3.52
+Linear SVM,"C=0.5, cw=mild",0.5,mild,0.90376280535855,0.566953147599325,4.82
+Linear SVM,"C=1.0, cw=mild",1.0,mild,0.8991331757289204,0.5587406885238647,7.07
+Linear SVM,"C=2.0, cw=mild",2.0,mild,0.8936170212765957,0.5499337178392709,11.06
+Linear SVM,"C=0.1, cw=none",0.1,none,0.9048463356973995,0.48725153224493417,2.02
+Linear SVM,"C=0.25, cw=none",0.25,none,0.9086879432624113,0.5267294990297148,2.49
+Linear SVM,"C=0.5, cw=none",0.5,none,0.9078999211977935,0.5408152938718662,3.16
+Linear SVM,"C=1.0, cw=none",1.0,none,0.9052403467297084,0.5473040282902779,4.36
+Linear SVM,"C=2.0, cw=none",2.0,none,0.900709219858156,0.5482757423920167,6.72
+Logistic Regression,"C=0.5, cw=balanced",0.5,balanced,0.8226950354609929,0.5413666409983496,10.13
+Logistic Regression,"C=1.0, cw=balanced",1.0,balanced,0.8376674546887313,0.5429705552089611,15.41
+Logistic Regression,"C=2.0, cw=balanced",2.0,balanced,0.8518518518518519,0.5488455507213652,22.14
+Logistic Regression,"C=4.0, cw=balanced",4.0,balanced,0.8592395587076438,0.5489454856588661,18.89
+Logistic Regression,"C=0.5, cw=sqrt_balanced",0.5,sqrt_balanced,0.900709219858156,0.5833609189864003,10.36
+Logistic Regression,"C=1.0, cw=sqrt_balanced",1.0,sqrt_balanced,0.8987391646966115,0.5772850284858678,13.69
+Logistic Regression,"C=2.0, cw=sqrt_balanced",2.0,sqrt_balanced,0.8943065405831363,0.5642740001706948,16.65
+Logistic Regression,"C=4.0, cw=sqrt_balanced",4.0,sqrt_balanced,0.8933215130023641,0.5617318773765977,20.39
+Logistic Regression,"C=0.5, cw=mild",0.5,mild,0.8960795902285263,0.5826165322009892,10.98
+Logistic Regression,"C=1.0, cw=mild",1.0,mild,0.8923364854215918,0.5751118787015413,14.04
+Logistic Regression,"C=2.0, cw=mild",2.0,mild,0.8907604412923562,0.5671628543131364,13.64
+Logistic Regression,"C=4.0, cw=mild",4.0,mild,0.8896769109535066,0.5613657367349711,19.26
+Multinomial NB,"alpha=0.05, cw=balanced",0.05,balanced,0.8298857368006304,0.5361338796660565,0.12
+Multinomial NB,"alpha=0.1, cw=balanced",0.1,balanced,0.8165878644602049,0.5290686481153838,0.06
+Multinomial NB,"alpha=0.25, cw=balanced",0.25,balanced,0.7923561859732072,0.5196021676095576,0.06
+Multinomial NB,"alpha=0.5, cw=balanced",0.5,balanced,0.7709810874704491,0.5093287642327676,0.06
+Multinomial NB,"alpha=1.0, cw=balanced",1.0,balanced,0.7483254531126872,0.4972878425631877,0.06
+Multinomial NB,"alpha=2.0, cw=balanced",2.0,balanced,0.7296099290780141,0.4915455576493886,0.06
+Multinomial NB,"alpha=0.05, cw=sqrt_balanced",0.05,sqrt_balanced,0.8622931442080378,0.5570305604212221,0.06
+Multinomial NB,"alpha=0.1, cw=sqrt_balanced",0.1,sqrt_balanced,0.8563829787234043,0.5537944474874457,0.06
+Multinomial NB,"alpha=0.25, cw=sqrt_balanced",0.25,sqrt_balanced,0.8504728132387707,0.5461685163694479,0.06
+Multinomial NB,"alpha=0.5, cw=sqrt_balanced",0.5,sqrt_balanced,0.8609141055949566,0.548348443708946,0.06
+Multinomial NB,"alpha=1.0, cw=sqrt_balanced",1.0,sqrt_balanced,0.8812056737588653,0.5422231614714714,0.06
+Multinomial NB,"alpha=2.0, cw=sqrt_balanced",2.0,sqrt_balanced,0.8929275019700552,0.4999448914201123,0.05
+BiGRU,"hid=128, drop=0.4, lr=0.001, cw=sqrt_balanced",128.0,sqrt_balanced,0.8787431048069346,0.57060711970643,403.79
+BiGRU,"hid=192, drop=0.45, lr=0.0008, cw=sqrt_balanced",192.0,sqrt_balanced,0.893715524034673,0.5704824399647458,488.22
+BiGRU,"hid=128, drop=0.4, lr=0.001, cw=mild",128.0,mild,0.871059889676911,0.5616950918284359,402.53
+BiGRU,"hid=192, drop=0.4, lr=0.001, cw=balanced",192.0,balanced,0.792651694247439,0.5180284960703042,522.17
+BanglaBERT (Threshold Cal.),"mult=[0.5, 0.4, 1.0]",1.0,threshold,0.9091804570527975,0.6516764087955015,1.0
