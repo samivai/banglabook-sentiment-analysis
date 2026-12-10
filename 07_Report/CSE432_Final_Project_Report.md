@@ -167,12 +167,12 @@ Four ensemble strategies combined predictions across `BanglaBERT`, `Tuned Linear
 
 ---
 
-## 8. Interactive Deployment (`06_Streamlit_App/`)
+## 8. Interactive Deployment (`06_Streamlit_App/`, `netlify_site/` & GitHub)
 
-An interactive Streamlit application (`06_Streamlit_App/app.py`) was developed supporting:
-- **Single Review Prediction** with BanglaBERT or Linear SVM and live word-level occlusion highlight (`Green` = supporting, `Red` = opposing).
-- **Batch CSV Prediction** with downloadable sentiment/confidence CSVs.
-- **Project Results & Explainability Dashboard** displaying validation/test metrics and generated visualizations.
+Two complementary deployment interfaces were built and published:
+- **Live Public Website (Netlify):** Hosted at `https://banglabook-sentiment-analysis.netlify.app`, running the **Tuned Linear SVM** (`1.17 MB` exported TF-IDF + SVM weights in pure client-side JavaScript, `91.35%` Test Accuracy) with instant single-review predictions, green/red word-contribution highlights, batch CSV scoring, interactive benchmark tables, and Explainable AI visualizations.
+- **Full Python Streamlit Application (`06_Streamlit_App/app.py`):** Supports dual-engine local/server inference with fine-tuned **BanglaBERT** (`csebuetnlp/banglabert` + leave-one-out `[MASK]` occlusion explainability) and **Linear SVM**, batch CSV scoring, and results dashboard.
+- **GitHub Repository:** Published at `https://github.com/samivai/banglabook-sentiment-analysis`.
 
 ---
 

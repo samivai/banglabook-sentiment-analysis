@@ -39,8 +39,10 @@
 ### Slide 10: Error Analysis by Review Length
 - Medium (`6–20` words): **`0.6450` Macro F1** (`10.27%` error); Short (`<=5` words): `0.5733` Macro F1 (`20.34%` error).
 
-### Slide 11: Interactive Streamlit App (Stage 14)
-- `06_Streamlit_App/app.py` supporting live `BanglaBERT` + occlusion highlighting, `Linear SVM`, batch CSV scoring, and interactive results dashboard.
+### Slide 11: Web Deployment — Live Netlify App, Streamlit & GitHub (Stage 14)
+- **Live Hosted Website (Netlify):** `https://banglabook-sentiment-analysis.netlify.app` — runs our Tuned Linear SVM (`1.17 MB` quantized JSON, `91.35%` Test Acc) 100% client-side in JavaScript with instant Bangla sentiment prediction, green/red word highlights, batch CSV scoring, and interactive charts/tables.
+- **Python Streamlit App:** `06_Streamlit_App/app.py` supporting full fine-tuned `BanglaBERT` (`csebuetnlp/banglabert`) + `[MASK]` occlusion explainability alongside `Linear SVM`.
+- **GitHub Repository:** `https://github.com/samivai/banglabook-sentiment-analysis` containing all notebooks (`02`–`10`), results, explainability reports, report, and slides.
 
 ### Slide 12: Conclusions & Future Work (Stage 15)
 - Summary of all 15 completed stages and future directions (Neutral-focused augmentation, focal loss, end-to-end joint fine-tuning).
